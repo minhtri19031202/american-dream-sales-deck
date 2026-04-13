@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>American Dream | The Future of Retail & Entertainment</title>
+    
+    <!-- Fonts: Playfair Display (Luxury) & Inter (Modern Tech) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- CSS Entry Point -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <h1 class="logo-text">AMERICAN DREAM</h1>
+            <div class="progress-bar"><div class="fill"></div></div>
+        </div>
+    </div>
+
+    <!-- Navigation (Glassmorphism) -->
+    <nav id="navbar">
+        <div class="nav-logo">AD.</div>
+        <ul class="nav-links">
+            <li><a href="#hero" class="active">Overview</a></li>
+            <li><a href="#stats">Scale</a></li>
+            <li><a href="#retail">Retail</a></li>
+            <li><a href="#entertainment">Experience</a></li>
+            <li><a href="#contact" class="btn-nav">Inquire</a></li>
+        </ul>
+        <div class="menu-toggle">☰</div>
+    </nav>
+
+    <main id="app">
+        
+        <!-- HERO SECTION -->
+        <section id="hero" class="section hero-section">
+            <div class="video-bg-container">
+                <!-- Đã cập nhật đường dẫn local -->
+                <video autoplay muted loop playsinline poster="assets/images/hero/hero-poster.jpg">
+                    <source src="assets/videos/hero-bg.mp4" type="video/mp4">
+                </video>
+                <div class="overlay-gradient"></div>
+            </div>
+            <div class="content-wrapper fade-in-up">
+                <span class="eyebrow">New Jersey, USA</span>
+                <h1>Beyond Shopping.<br>A World Within.</h1>
+                <p class="subtitle">3 million sq ft of retail, entertainment, and hospitality. The most visited destination in the Western Hemisphere.</p>
+                <div class="cta-group">
+                    <button class="btn-primary" id="exploreBtn">Explore Opportunities</button>
+                    <button class="btn-secondary" id="watchFilmBtn">Watch Film</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- DATA & SCALE SECTION -->
+        <section id="stats" class="section stats-section">
+            <div class="container">
+                <div class="grid-stats">
+                    <div class="stat-item glass-card">
+                        <h3 class="counter" data-target="3000000">0</h3>
+                        <p>Square Feet</p>
+                    </div>
+                    <div class="stat-item glass-card">
+                        <h3 class="counter" data-target="450">0</h3>
+                        <p>Stores & Restaurants</p>
+                    </div>
+                    <div class="stat-item glass-card">
+                        <h3 class="counter" data-target="40">0</h3>
+                        <p>Million Annual Visitors</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RETAIL MODULE -->
+        <section id="retail" class="section split-section">
+            <div class="split-content left fade-in-up">
+                <span class="eyebrow">Retail Ecosystem</span>
+                <h2>A Curated Collection</h2>
+                <p>From high-street favorites to luxury flagships. Our retail mix is designed to maximize dwell time and conversion.</p>
+                <ul class="feature-list">
+                    <li>Direct access from NYC via tunnel</li>
+                    <li>High-income demographic catchment</li>
+                    <li>Year-round foot traffic drivers</li>
+                </ul>
+                <button class="btn-text">View Leasing Plan →</button>
+            </div>
+            <div class="split-image right fade-in-up">
+                <!-- Đã cập nhật đường dẫn local -->
+                <img src="assets/images/retail/retail-fashion.jpg" alt="Luxury Retail Interior" loading="lazy">
+            </div>
+        </section>
+
+        <!-- ENTERTAINMENT MODULE (The Differentiator) -->
+        <section id="entertainment" class="section dark-section">
+            <div class="container">
+                <div class="section-header center fade-in-up">
+                    <span class="eyebrow">Entertainment First</span>
+                    <h2>More Than A Mall</h2>
+                </div>
+                
+                <div class="card-grid">
+                    <!-- Card 1: Nickelodeon Universe -->
+                    <div class="glass-card hover-lift fade-in-up">
+                        <!-- Đã cập nhật đường dẫn local -->
+                        <div class="card-img" style="background-image: url('assets/images/entertainment/entertainment-theme-park.jpg');"></div>
+                        <div class="card-body">
+                            <h3>Nickelodeon Universe</h3>
+                            <p>The largest indoor theme park in the Western Hemisphere. A massive driver for family tourism.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: DreamWorks Water Park -->
+                    <div class="glass-card hover-lift fade-in-up">
+                        <!-- Đã cập nhật đường dẫn local -->
+                        <div class="card-img" style="background-image: url('assets/images/entertainment/entertainment-water-park.jpg');"></div>
+                        <div class="card-body">
+                            <h3>DreamWorks Water Park</h3>
+                            <p>Year-round aquatic adventure featuring iconic characters. Unmatched dwell time.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Big Snow Ski Slope -->
+                    <div class="glass-card hover-lift fade-in-up">
+                        <!-- Đã cập nhật đường dẫn local -->
+                        <div class="card-img" style="background-image: url('assets/images/entertainment/entertainment-ski.jpg');"></div>
+                        <div class="card-body">
+                            <h3>Big Snow Ski Slope</h3>
+                            <p>The first indoor real-snow ski slope in North America. A unique global attraction.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT / CTA -->
+        <section id="contact" class="section contact-section">
+            <div class="container narrow fade-in-up">
+                <h2>Start The Conversation</h2>
+                <p>Ready to define the future of retail? Contact our leasing team.</p>
+                
+                <form id="leadForm" class="glass-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Full Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Business Email</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="interest">
+                            <option value="" disabled selected>Select Interest</option>
+                            <option value="leasing">Retail Leasing</option>
+                            <option value="sponsorship">Sponsorship</option>
+                            <option value="events">Event Booking</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">Request Deck</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 American Dream Meadowlands. Concept by Ngo Dinh Minh Tri.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

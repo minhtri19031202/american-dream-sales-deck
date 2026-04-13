@@ -1,0 +1,27 @@
+#loader {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: #000; z-index: 9999; display: flex; justify-content: center; align-items: center;
+    transition: opacity 0.8s ease;
+}
+.loader-content { text-align: center; }
+.progress-bar { width: 200px; height: 2px; background: #333; margin-top: 20px; overflow: hidden; }
+.fill { width: 0%; height: 100%; background: var(--accent-gold); animation: load 2s ease forwards; }
+@keyframes load { to { width: 100%; } }
+
+.hero-section { height: 100vh; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.video-bg-container { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; }
+video { width: 100%; height: 100%; object-fit: cover; }
+.overlay-gradient {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(5,5,5,1));
+}
+.content-wrapper { z-index: 2; text-align: center; max-width: 900px; padding: 0 1rem; }
+h1 { font-family: var(--font-heading); font-size: clamp(3rem, 5vw, 5rem); line-height: 1.1; margin-bottom: 1.5rem; }
+h2 { font-family: var(--font-heading); font-size: clamp(2rem, 4vw, 3.5rem); margin-bottom: 1rem; }
+.eyebrow { text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; color: var(--accent-gold); display: block; margin-bottom: 1rem; }
+.subtitle { margin: 0 auto 2rem auto; font-size: 1.25rem; color: var(--text-secondary); }
+.cta-group { display: flex; gap: 1rem; justify-content: center; margin-top: 2rem; }
+
+.fade-in-up { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+.fade-in-up.visible { opacity: 1; transform: translateY(0); }
+.stat-item h3 { font-size: 3.5rem; color: var(--accent-gold); margin-bottom: 0.5rem; font-family: var(--font-body); font-weight: 300; }
